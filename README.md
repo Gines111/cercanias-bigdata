@@ -1,12 +1,12 @@
-# 🚆 Cercanías Big Data
+#  Cercanías Big Data
 
 > Pipeline de Big Data que recoge en tiempo real el estado de los trenes de Cercanías, lo compara con los horarios oficiales y analiza su puntualidad.
 
-> ⚠️ **Proyecto en desarrollo.** Este README se irá actualizando en cada fase del curso.
+>  **Proyecto en desarrollo.** Este README se irá actualizando en cada fase del curso.
 
 ---
 
-## 🗂️ Fuentes de datos
+##  Fuentes de datos
 
 El proyecto usa datos abiertos oficiales de **Renfe Operadora** y del **Instituto Nacional de Estadística (INE)**, de todos los núcleos de Cercanías de España.
 
